@@ -1,0 +1,7 @@
+{
+  "name": "catalogocamisas",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
