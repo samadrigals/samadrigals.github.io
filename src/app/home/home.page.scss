@@ -1,27 +1,104 @@
-#container {
+/* Fondo general */
+ion-content {
+  --background: #ffffff;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+ion-content::part(scroll)::-webkit-scrollbar {
+  display: none;
+}
+
+/* Estructura centrada */
+ion-grid {
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+ion-row {
+  justify-content: center;
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+ion-col {
+  padding: 6px;
+  flex: 0 0 50%;
+  max-width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Tarjetas */
+ion-card {
+  width: 95%;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
   text-align: center;
+  transition: transform 0.2s ease-in-out;
 
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+  &:hover {
+    transform: scale(1.02);
+  }
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
+ion-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-bottom: 1px solid #eee;
 }
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
+/* Contenido de las tarjetas */
+ion-card-content {
+  padding: 8px;
 
-  color: #8c8c8c;
+  h2 {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 6px 0;
+    color: #000;
+  }
 
-  margin: 0;
+  p {
+    font-size: 13px;
+    color: #555;
+    margin: 4px 0;
+  }
+
+  strong {
+    font-size: 14px;
+    color: #000;
+  }
+
+  .tag {
+    color: red;
+    font-weight: 600;
+  }
 }
 
-#container a {
-  text-decoration: none;
+/* Título centrado */
+ion-title.title {
+  text-align: center;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Botón de menú (SVG hamburguesa) */
+#menu-button {
+  color: #000;
+  --background: transparent;
+  --padding-start: 0;
+  --padding-end: 0;
+}
+
+.menu-icon {
+  width: 26px;
+  height: 26px;
+  fill: #000;
 }

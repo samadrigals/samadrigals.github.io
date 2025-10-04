@@ -6,6 +6,10 @@ export const routes: Routes = [
     loadComponent: () => import('./home/home.page').then((m) => m.HomePage),
   },
   {
+    path: 'madrid',
+    loadComponent: () => import('./camisas/madrid/home.page').then((m) => m.MadridHomePage),
+  },
+  {
     path: '',
     redirectTo: 'home',
     pathMatch: 'full',

@@ -1,20 +1,107 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
-  </ion-toolbar>
-</ion-header>
-
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
+<!-- ===== MENÚ LATERAL ===== -->
+<ion-menu side="end" menuId="main-menu" contentId="main-content" type="overlay">
+  <ion-header>
     <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
+      <ion-title>Menú</ion-title>
     </ion-toolbar>
   </ion-header>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
+  <ion-content>
+    <ion-list>
+      <ion-item>
+        <ion-label>Lo Nuevo</ion-label>
+      </ion-item>
+      <ion-item>
+        <ion-label>Hombre</ion-label>
+      </ion-item>
+      <ion-item>
+        <ion-label>Mujer</ion-label>
+      </ion-item>
+      <ion-item>
+        <ion-label>Niño/a</ion-label>
+      </ion-item>
+      <ion-item>
+        <ion-label>Ofertas</ion-label>
+      </ion-item>
+      <ion-item>
+        <ion-label>SNKRS</ion-label>
+      </ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+
+<!-- ===== CONTENIDO PRINCIPAL ===== -->
+<ion-header>
+  <ion-toolbar>
+    <ion-title class="title">Más vendidas</ion-title>
+
+    <!-- Botón que abre el menú (automático con IonMenuButton) -->
+    <ion-buttons slot="end">
+      <ion-menu-button autoHide="false">
+        <svg xmlns="http://www.w3.org/2000/svg" class="menu-icon" viewBox="0 0 24 24" width="28" height="28">
+          <path fill="currentColor" d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" />
+        </svg>
+      </ion-menu-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content id="main-content">
+  <ion-grid>
+    <ion-row>
+      <!-- Producto 1 -->
+<ion-col size="6" sizeMd="6">
+  <ion-card routerLink="/madrid" style="cursor: pointer;">
+    <img src="assets/img/img1.jpeg" alt="img 1" />
+    <ion-card-content>
+      <p class="tag">Just In</p>
+      <h2>DJ Lagway Florida</h2>
+      <p>Men’s Nike Dri-FIT College NIL Game img</p>
+      <strong>$140</strong>
+    </ion-card-content>
+  </ion-card>
+</ion-col>
+
+
+
+      <!-- Producto 2 -->
+      <ion-col size="6" sizeMd="6">
+        <ion-card href="../camisas/madrid/home.page.html">
+          <img src="assets/img/img2.jpeg" alt="img 2" />
+          <ion-card-content>
+            <p class="tag">Just In</p>
+            <h2>Travis Kelce Kansas City Chiefs</h2>
+            <p>Big Kids' Nike NFL Game img</p>
+            <strong>$90</strong>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+
+      <!-- Producto 3 -->
+      <ion-col size="6" sizeMd="6">
+        <ion-card href="AQUILASNUEVOSARCHIVOS/detalle.page.html">
+          <img src="assets/img/img3.jpeg" alt="img 3" />
+          <ion-card-content>
+            <p class="tag">Just In</p>
+            <h2>Manny Machado San Diego Padres</h2>
+            <p>Men’s Nike Dri-FIT ADV MLB Elite img</p>
+            <strong>$150</strong>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+
+      <!-- Producto 4 -->
+      <ion-col size="6" sizeMd="6">
+        <ion-card href="AQUILASNUEVOSARCHIVOS/detalle.page.html">
+          <img src="assets/img/img4.jpeg" alt="img 4" />
+          <ion-card-content>
+            <p class="tag">Just In</p>
+            <h2>FC Barcelona 2025/26 Stadium Home</h2>
+            <p>Men’s Nike Dri-FIT Soccer Replica img</p>
+            <strong>$95</strong>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
 </ion-content>
